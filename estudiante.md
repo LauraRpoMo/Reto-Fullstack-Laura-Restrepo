@@ -332,5 +332,5 @@ Proyecto de uso educativo.
 
 ## ✨ Autor
 
-[Tu Nombre]
-Desarrollador Full Stack en formación 🚀
+[Laura Restrepo Morales]
+Desarrolladora Full Stack en formación 🚀
